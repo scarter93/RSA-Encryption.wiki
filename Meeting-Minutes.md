@@ -21,3 +21,11 @@
 - This took longer than expected, but served its purpose as it was useful for understanding the task ahead of us, and that it need to be changed
 - Time: 4 hours
 - Next meeting has not been chosen yet
+
+##Meeting 03/08/2016
+
+- Discussed the recent progress with the Montgomery Multiplier.
+- We are a little behind the scheduled work breakdown, but will be catching up this week.
+- Stephen has almost finished working on the Montgomery Multiplier which needs to be tested and verified.
+- Testing documentation will be available on the Wiki soon.
+- Discussed the use of branches for individual modules which can be combined later
