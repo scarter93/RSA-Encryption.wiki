@@ -7,6 +7,8 @@
 - Set next meeting for 2/11/2016 for confirm project and abstract
 - Time: 2 hours
 
+***
+
 ##Meeting on 2/11/2016
 
 - Met to finalize the project idea and write the abstract
@@ -15,6 +17,8 @@
 - Next meeting was not set
 - Time: 2 Hours
 
+***
+
 ##Meeting on 2/19/2016
 
 - Met to revisit the project abstract and create a gantt chart
@@ -22,10 +26,14 @@
 - Time: 4 hours
 - Next meeting has not been chosen yet
 
+***
+
 ##Meeting 03/08/2016
 
 - Discussed the recent progress with the Montgomery Multiplier.
+   - Stephen has finished working on the Montgomery Multiplier which needs to be tested and verified.
 - We are a little behind the scheduled work breakdown, but will be catching up this week.
-- Stephen has almost finished working on the Montgomery Multiplier which needs to be tested and verified.
+   - Luis will work on the exponentiation module.
+   - Jacob will work on presentation (we will all work on this at some point) and more testing. 
 - Testing documentation will be available on the Wiki soon.
 - Discussed the use of branches for individual modules which can be combined later
