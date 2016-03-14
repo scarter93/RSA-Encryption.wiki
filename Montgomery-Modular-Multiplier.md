@@ -8,7 +8,7 @@ We initially decided to use std_logic_vectors for out inputs and outputs, howeve
 
 We had a few issues:
 
-- Initially we wanted the operation to be asynchronous however this has been an issue due to recursion in sensitivity list. Currently we have it clocked (runs on the falling and rising edge), if we have time we want to remove it from the list to make it more optimal.
+- Initially we wanted the operation to be asynchronous however this has been an issue due to recursion in sensitivity list. Currently we have it clocked (runs on the rising edge), if we have time we want to make the entire operation asynchronous to make it more optimal.
 - Parallel loops -- this was resolved early on and was a mistake we should have been able to avoid from the start of the project.
 - Reducing the shift-add operations from two dependent clock cycles to a single clock cycle i.e. doing prelim checking of add operation results with a simple `if-statement xor`.
 
