@@ -37,3 +37,10 @@
    - Jacob will work on presentation (we will all work on this at some point) and more testing. 
 - Testing documentation will be available on the Wiki soon.
 - Discussed the use of branches for individual modules which can be combined later
+
+##Meeting 03/14/2016
+
+- Look at where Luis lives (far af)
+- Discussed synthesize Modular/exponentiation units 
+- Clarify tests and verify Montgomery Modular Multiplication unit.
+- Discussed Feedback from presentation, everyone will share more tasks
