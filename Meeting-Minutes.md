@@ -44,3 +44,21 @@
 - Discussed synthesize Modular/exponentiation units 
 - Clarify tests and verify Montgomery Modular Multiplication unit.
 - Discussed Feedback from presentation, everyone will share more tasks
+
+
+##Meeting 03/27/2016
+- Discussed Python test script and generation of test data
+- Discussed correctness of Modular Exponentiation Module
+    - Issue with hardware realization of algorithm -- fixed
+- Started comparison module
+
+##Meeting 04/09/2016
+- Fixed issue with modular multiplier, was off on data width
+- Need to run timing analysis in Quartus II -- Expontent (3 inputs then 1 input)
+- Pre_compute K
+- Modify mod_exp for only on input and fixed encryption/decryption keys
+
+##Meeting 04/11/2016
+- Working on comparison module -- need to finish
+- Discussed presentation feedback
+- Paper started 
