@@ -62,3 +62,9 @@
 - Working on comparison module -- need to finish
 - Discussed presentation feedback
 - Paper started 
+
+###Tasks to be completed:
+* Synthesize comparison module
+* Check the correctness for more bits of exp
+* Synthesize exp for Stratix IV (larger width?)
+* Finish Paper
