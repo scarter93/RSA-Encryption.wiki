@@ -1,13 +1,13 @@
-##Draft Feedback
+#Draft Feedback
 
-#General feedback:
+##General feedback:
 * Capitalize citations
 * Python references repetitive
 * Why python
 * Reference carefully
 * Need for encryption (source?)
 
-#High level issues:
+##High level issues:
 * Lacking content
 * See pdf feedback
 * Look at project compendium for examples
@@ -20,5 +20,5 @@
 * Explain challenges + Design decisions
 * Meaningful comparisons
 
-Other stuff:
+##Other stuff:
 * Remove / clarify listing 1
